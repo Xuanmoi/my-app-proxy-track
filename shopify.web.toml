@@ -1,7 +1,7 @@
-name = "React Router"
+name = "Nuxt"
 roles = ["frontend", "backend"]
 webhooks_path = "/webhooks/app/uninstalled"
 
 [commands]
 predev = "npx prisma generate"
-dev = "npx prisma migrate deploy && npm exec react-router dev"
+dev = "npx prisma migrate deploy && npm run nuxt:dev"

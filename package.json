@@ -2,7 +2,12 @@
   "name": "my-app-proxy-track",
   "private": true,
   "scripts": {
-    "build": "react-router build",
+    "nuxt:dev": "nuxt dev",
+    "nuxt:build": "nuxt build",
+    "nuxt:preview": "nuxt preview",
+    "nuxt:generate": "nuxt generate",
+    
+    "build": "nuxt build",
     "dev": "shopify app dev",
     "config:link": "shopify app config link",
     "generate": "shopify app generate",

@@ -1,0 +1,1 @@
+export { default } from "file:///F:/CodeStorage/shopify-app/my-app-proxy-track/node_modules/@nuxt/vite-builder/dist/runtime/client.manifest.mjs"
